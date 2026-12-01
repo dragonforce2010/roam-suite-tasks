@@ -2,10 +2,10 @@
   "name": "Roam Suite: tasks",
   "version": "0.1.0",
   "main": "extension.js",
-  "sourceCommit": "ca4cf7d8870a91d786026c009efaa778cc8586d3",
+  "sourceCommit": "85854a62e4095ef5880da8ac2e1f2e82b1b2c5fa",
   "dirty": false,
-  "sha256": "9ac777c3b7e4bdf30b480203e4536efe254aa41b07e29a7bf47aeae431911133",
-  "bytes": 48652,
+  "sha256": "bf4a54b1ff94335c337a3c4ca180b2c37a055c3048e3af6f7d89b552e42bc6ae",
+  "bytes": 48937,
   "inputs": [
     "packages/core/src/index.ts",
     "packages/core/src/roam.ts",

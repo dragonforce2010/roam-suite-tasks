@@ -147,3 +147,11 @@ test('civil schedule dates survive DST and completion activity uses the actual l
     assert.equal(addDays('2026-09-27', 1), '2026-09-28');
   } finally { if (previous === undefined) delete process.env.TZ; else process.env.TZ = previous; }
 });
+
+// (seen in Roam) heatmap day details listed "{{[[DONE]]}} Reply to beta feedback" instead of a readable title.
+test('activity source labels show a checkbox instead of the raw task macro', async () => {
+  const { blockLabel } = await import('../packages/tasks/src/model.ts');
+  assert.equal(blockLabel('{{[[DONE]]}} Reply to beta feedback #engineering\ncompleted:: 2026-11-30T09:15:00-07:00'), '☑ Reply to beta feedback #engineering');
+  assert.equal(blockLabel('{{[[TODO]]}} Write release notes'), '☐ Write release notes');
+  assert.equal(blockLabel('Plain block'), 'Plain block');
+});
